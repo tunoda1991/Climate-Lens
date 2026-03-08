@@ -1,0 +1,7 @@
+project_id = "mkvweciqqsrkcsgimsmy"
+
+[functions.curate-news]
+verify_jwt = false
+
+[functions.curate-social]
+verify_jwt = false
